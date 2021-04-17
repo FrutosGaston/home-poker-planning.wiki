@@ -13,7 +13,8 @@ Las tecnologias aplicadas son:
 * ArchUnit: como herramienta para testing de arquitectura.
 
 ## Frontend
-En el Frontend se desarrolla con una arquitectura basada en el patron MVC.
+En el Frontend se desarrolla con una arquitectura basada en el patron MVC. 
+La aplicación cuenta con Internacionalización integrada en los idiomas español e inglés.
 Las tecnologias empleadas son:
 * TypeScript: como lenguaje principal.
 * Angular 11: como framework principal.
