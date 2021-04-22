@@ -12,6 +12,19 @@ Las tecnologias aplicadas son:
 * JUnit: como herramienta de testing unitario.
 * ArchUnit: como herramienta para testing de arquitectura.
 
+### Estructura de paquetes
+
+Se definió la siguiente taxonomía de paquetes:
+
+   * **application:** Encapsula toda la lógica de negocio y el modelo del dominio.
+        * **domain:** Contiene entidades del dominio. Representa el nucleo de toda la aplicación.
+        * **usescases:** Abstracción de los casos de uso del sistema. Contiene además la definición de los puertos y excepciones.
+   * **adapters:** Representa la capa de adaptadores (como su nombre indica) que se conectarán en los puertos expuestos por el sistema
+   * **config:** Capa transversal a toda la aplicación que contendrá las distintas configuraciones y aspectos del bff.
+        
+![alt text](https://github.com/FrutosGaston/home-poker-planning/blob/main/docs/packages.png)
+
+
 ## Frontend
 En el Frontend se desarrolla con una arquitectura basada en el patron MVC. 
 La aplicación cuenta con Internacionalización integrada en los idiomas español e inglés.
