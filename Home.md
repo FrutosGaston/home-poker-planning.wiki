@@ -1,7 +1,6 @@
 # Home Planning Poker
 ![logo](https://github.com/FrutosGaston/home-poker-planning/blob/main/docs/logo-hpp.svg)
 
-Home Planning Poker es una plataforma en la que podremos simular virtualmente la conocida practica llamada de manera similar: [Planning Poker](https://es.wikipedia.org/wiki/Planning_poker).
-Aquí seremos capaces de crear una sala en línea, asignarle las tareas que queremos estimar en la sesión, elegir nuestro mazo favorito y finalmente invitar a nuestro equipo para estimar en conjunto.
+Home Planning Poker is a platform where we can virtually simulate the well-known practice called similarly: [Planning Poker](https://en.wikipedia.org/wiki/Planning_poker). Here, we will be able to create an online room, assign the tasks we want to estimate in the session, choose our favorite deck, and finally, invite our team to estimate together.
 
-## [Repositorio frontend](https://github.com/FrutosGaston/home-poker-planning-ui)
+## [Frontend Repository](https://github.com/FrutosGaston/home-poker-planning-ui)
